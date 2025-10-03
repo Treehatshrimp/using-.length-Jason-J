@@ -17,7 +17,7 @@ Your task is to:
 // Predefined strings
 let stringOne = "Coding Bootcamp";
 let stringTwo = "JavaScript";
-let stringThree = "";
+let stringThree = " ";
 
 // Your task: Assign the length of each string to the corresponding variable
 let lengthOne;   // Length of stringOne
@@ -25,6 +25,12 @@ let lengthTwo;   // Length of stringTwo
 let lengthThree; // Length of stringThree
 
 // Your code here
+lengthOne = stringOne.length;
+lengthTwo = stringTwo.length;
+lengthThree = stringThree.length;
 
+console.log("Length of stringOne:", lengthOne);     // Expected output: 15
+console.log("Length of stringTwo:", lengthTwo);     // Expected output: 10
+console.log("Length of stringThree:", lengthThree); // Expected output: 0
 
 
